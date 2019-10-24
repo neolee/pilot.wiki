@@ -5,7 +5,7 @@
 
 ## 常见问题：环境配置
 
-**提示**：[配置指南](https://github.com/neolee/pilot/blob/master/x1-setup.md) 是不断更新以反映我们收集到的问题和环境的变化，遇到环境配置问题可以先访问该指南，从头尝试。
+**提示**：[配置指南](https://github.com/neolee/pilot/blob/master/x1-setup.md) 会不断更新以反映我们收集到的问题和环境的变化，遇到环境配置问题可以先访问该指南，从头尝试。
 
 ### Windows 下遇到问题怎么办？
 答：常规性的检查是在一个 PowerShell 命令行界面中依次执行如下的命令：
