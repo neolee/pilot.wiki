@@ -1,3 +1,7 @@
+## 支线课程
+
+* [第一讲 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
+
 ## 常见问题：GitHub
 
 ### 如何在 Issues 中贴图？
