@@ -1,6 +1,6 @@
 ## 支线课程
 
-* [第一讲 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
+* [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
 * [第二讲 - Git 和 GitHub 简明入门](https://www.bilibili.com/video/av73411755)
 
 ## 常见问题：GitHub
