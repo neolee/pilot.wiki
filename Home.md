@@ -8,6 +8,9 @@
 ### 如何在 Issues 中贴图？
 答：拷贝图片，直接在输入框中粘贴；或者将图片文件拖到输入框中。输入框中会显示 “Uploading pic...”，等这句话变成 `<img src=...>` 的一串再提交。
 
+### 如何同步最新版本的学习用书到我 fork 的仓库里？
+答：按照 [GitHub 官方指引](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser) 操作。
+
 ## 常见问题：环境配置
 
 **提示**：[配置指南](https://github.com/neolee/pilot/blob/master/x1-setup.md) 会不断更新以反映我们收集到的问题和环境的变化，遇到环境配置问题可以先访问该指南，从头尝试。
