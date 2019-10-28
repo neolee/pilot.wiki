@@ -9,7 +9,7 @@
 答：拷贝图片，直接在输入框中粘贴；或者将图片文件拖到输入框中。输入框中会显示 “Uploading pic...”，等这句话变成 `<img src=...>` 的一串再提交。
 
 ### 如何同步最新版本的学习用书到我 fork 的仓库里？
-答：打开你 fork 的那个 pilot-student 仓库，点击 Compare 按钮，并按照 [GitHub 官方指引](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser) 操作。
+答：打开你 fork 的那个 pilot-student 仓库，点击 Compare 按钮，并按照 [GitHub 官方指引](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser) 操作。完成后到你本地的学习用书目录下执行 `git pull` 即可。
 
 ## 常见问题：环境配置
 
