@@ -2,6 +2,7 @@
 
 * [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
 * [第二讲 - Git 和 GitHub 简明入门](https://www.bilibili.com/video/av73411755)
+* [第三讲 - Jupyter Lab](https://www.bilibili.com/video/av74039311/)
 
 ## 常见问题：GitHub
 
