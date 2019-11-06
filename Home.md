@@ -20,7 +20,7 @@
 答：常规性的检查是在一个 PowerShell 命令行界面中依次执行如下的命令：
 ```powershell
 $PSVersionTable.PSVersion.Major
-$env.Path
+$env:Path
 
 scoop checkup
 scoop update
