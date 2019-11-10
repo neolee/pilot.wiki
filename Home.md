@@ -47,6 +47,9 @@ cd
 del .\scoop -Force
 ```
 
+### 可不可以把 Scoop 装在我指定的目录下（比如别的盘下面）？
+答：可以，具体可以参考[官方指南](https://github.com/lukesampson/scoop/wiki/Quick-Start)。
+
 ### scoop checkup 是干什么的？
 答：这是 Scoop 的自检命令，一般按照其给出的建议做就好，比如在某些系统上它会建议你执行两个命令：
 ```powershell
