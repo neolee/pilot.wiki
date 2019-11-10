@@ -36,10 +36,15 @@ pip list
 ### 如何重装 Scoop？
 答：依次运行以下命令：
 ```powershell
-cd
-del .\scoop -Force
+scoop uninstall scoop
 Set-ExecutionPolicy RemoteSigned -scope CurrentUser
 iwr -useb get.scoop.sh | iex
+```
+
+如果上面第一句不成功，尝试另一个方案（假定你的 Scoop 安装在缺省位置）：
+```powershell
+cd
+del .\scoop -Force
 ```
 
 ### scoop checkup 是干什么的？
