@@ -1,10 +1,12 @@
-## 支线课程
+## 视频课程
 
-* [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
-* [第二讲 - Git 和 GitHub 简明入门](https://www.bilibili.com/video/av73411755)
-* [第三讲 - Jupyter Lab](https://www.bilibili.com/video/av74039311/) （不定期更新小 tips）
-* [第四讲 - Markdown](https://www.bilibili.com/video/av75225128/)
-* [第五讲 - 基本数据类型的表示和处理](https://www.bilibili.com/video/av75561581/)
+* [课程练习：聊天机器人](https://www.bilibili.com/video/av76528595/)
+
+* 支线课程 [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
+* 支线课程 [第二讲 - Git 和 GitHub 简明入门](https://www.bilibili.com/video/av73411755)
+* 支线课程 [第三讲 - Jupyter Lab](https://www.bilibili.com/video/av74039311/) （不定期更新小 tips）
+* 支线课程 [第四讲 - Markdown](https://www.bilibili.com/video/av75225128/)
+* 支线课程 [第五讲 - 基本数据类型的表示和处理](https://www.bilibili.com/video/av75561581/)
 
 ## 常见问题：GitHub
 
