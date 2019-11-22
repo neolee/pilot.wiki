@@ -20,6 +20,10 @@
 
 **提示**：[配置指南](https://github.com/neolee/pilot/blob/master/x1-setup.md) 会不断更新以反映我们收集到的问题和环境的变化，遇到环境配置问题可以先访问该指南，从头尝试。
 
+### 其他参考资料
+
+* [blueeyezhy](https://github.com/blueeyezhy) 同学总结的 [Windows 下命令行界面的一些经验](https://press.one/files/322f2647c0bb7f85f214c109a35bd3ce744b6710083e64e1b38e19de107076e5)
+
 ### Windows 下遇到问题怎么办？
 答：常规性的检查是在一个 PowerShell 命令行界面中依次执行如下的命令：
 ```powershell
