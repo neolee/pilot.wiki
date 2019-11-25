@@ -1,3 +1,7 @@
+## 公告
+
+[2019-11-25] **重要** 第一部分学习即将告一段落，请同学们抽空填写 [学习小结调查问卷](https://neolee331233.typeform.com/to/NNFIXm)。
+
 ## 视频课程
 
 * [课程练习：聊天机器人](https://www.bilibili.com/video/av76528595/)
