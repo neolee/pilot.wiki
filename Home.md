@@ -1,6 +1,6 @@
 ## 公告
 
-[2019-11-25] **重要** 第一部分学习即将告一段落，请同学们抽空填写 [学习小结调查问卷](https://neolee331233.typeform.com/to/NNFIXm)。
+[2019-11-28] **重要** 课程 S2 已发布，详情请见 [这里](https://github.com/neolee/pilot/blob/master/README-S2.md)。第一阶段的课程学习可以继续，已经告一段落的同学记得抽空填写 [S1 学习调查问卷](https://neolee331233.typeform.com/to/NNFIXm)。
 
 ## 视频课程
 
