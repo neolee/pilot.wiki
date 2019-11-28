@@ -6,6 +6,8 @@
 
 * [课程练习：聊天机器人](https://www.bilibili.com/video/av76528595/)
 
+* [如何学习编程 - 针对第一阶段学习问卷反馈分享一些思考](https://www.bilibili.com/video/av77348095/)
+
 * 支线课程 [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
 * 支线课程 [第二讲 - Git 和 GitHub 简明入门](https://www.bilibili.com/video/av73411755)
 * 支线课程 [第三讲 - Jupyter Lab](https://www.bilibili.com/video/av74039311/) （不定期更新小 tips）
