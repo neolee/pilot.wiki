@@ -15,7 +15,7 @@
 ### 你点我讲 On-Demand
 * [移动应用开发之 iOS 篇（SwiftUI）](https://www.bilibili.com/video/av78502970)
 
-p.s. 应部分同学请求，视频课程也镜像到 YouTube，具体地址参见 [视频课程主页](https://github.com/neolee/pilot/wiki/Video-Lectures)
+**注**：应部分同学请求，视频课程也镜像到 YouTube，具体地址参见 [视频课程主页](https://github.com/neolee/pilot/wiki/Video-Lectures)
 
 ## 问卷
 
