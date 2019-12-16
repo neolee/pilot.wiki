@@ -33,4 +33,4 @@
 
 ## 你点我讲 On-Demand
 * [移动应用开发之 iOS 篇（SwiftUI）](https://www.bilibili.com/video/av78502970)
-  * YouTube: [Pt.1]() | [Pt.2]()
+  * YouTube: [Pt.1](https://youtu.be/Jjpy80cQSCE) | [Pt.2](https://youtu.be/2X5OMhwk_jY)
