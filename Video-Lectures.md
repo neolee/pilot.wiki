@@ -1,3 +1,5 @@
+# 视频课程目录
+
 ## 主线课程
 * **S1 第10章** [数的进制、字符及字符编码、字符串基本操作](https://www.bilibili.com/video/av75561581/)
 * **S1 第11章** [课程练习：聊天机器人](https://www.bilibili.com/video/av76528595/)
