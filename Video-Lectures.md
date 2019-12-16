@@ -13,7 +13,7 @@
 
 ## 主线课程
 * **S1 第10章** [数的进制、字符及字符编码、字符串基本操作](https://www.bilibili.com/video/av75561581/)
-  * YouTube: [Pt.1]() | [Pt.2]() | [Pt.3]()
+  * YouTube: [Pt.1](https://youtu.be/KdOCcMzD-5M) | [Pt.2](https://youtu.be/RZOQd1Ulf68) | [Pt.3](https://youtu.be/X--Iif2S41Q)
 * **S1 第11章** [课程练习：聊天机器人](https://www.bilibili.com/video/av76528595/)
   * YouTube: [Pt.1]() | [Pt.2]() | [Pt.3]() | [Pt.4]() | [Pt.5]()
 * **S1-S2 幕间曲** [学习问卷反馈及一些思考](https://www.bilibili.com/video/av77348095/)
@@ -25,11 +25,11 @@
 * **新手必看** [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
   * YouTube: [Full](https://youtu.be/GF_QXIuyJh0)
 * [第二讲 - Git 和 GitHub 简明入门](https://www.bilibili.com/video/av73411755)
-  * YouTube: [Pt.1]() | [Pt.2]() | [Pt.3]() | [Pt.4]()
+  * YouTube: [Pt.1](https://youtu.be/7mo-aHRw5Sg) | [Pt.2](https://youtu.be/-2Fr5eWZmYA) | [Pt.3](https://youtu.be/RhOOI1YlfgY) | [Pt.4](https://youtu.be/TCmwVW2PPW8)
 * [第三讲 - Jupyter Lab 使用技巧（不定期更新）](https://www.bilibili.com/video/av74039311/)
-  * YouTube: [Pt.1]() | [Pt.2]()
+  * YouTube: [Pt.1](https://youtu.be/ByX4Rmk8Ttk) | [Pt.2](https://youtu.be/fL1rNw1-ItU)
 * [第四讲 - Markdown](https://www.bilibili.com/video/av75225128/)
-  * YouTube: [Pt.1]() | [Pt.2]()
+  * YouTube: [Pt.1](https://youtu.be/cAzENvAoZnE) | [Pt.2](https://youtu.be/wOINCAy4ygc)
 
 ## 你点我讲 On-Demand
 * [移动应用开发之 iOS 篇（SwiftUI）](https://www.bilibili.com/video/av78502970)
