@@ -15,11 +15,11 @@
 * **S1 第10章** [数的进制、字符及字符编码、字符串基本操作](https://www.bilibili.com/video/av75561581/)
   * YouTube: [Pt.1](https://youtu.be/KdOCcMzD-5M) | [Pt.2](https://youtu.be/RZOQd1Ulf68) | [Pt.3](https://youtu.be/X--Iif2S41Q)
 * **S1 第11章** [课程练习：聊天机器人](https://www.bilibili.com/video/av76528595/)
-  * YouTube: [Pt.1]() | [Pt.2]() | [Pt.3]() | [Pt.4]() | [Pt.5]()
+  * YouTube: [Pt.1](https://youtu.be/9IAXEBCM84M) | [Pt.2](https://youtu.be/HtPqjKtYNWU) | [Pt.3](https://youtu.be/BLVVDM9OQdM) | [Pt.4](https://youtu.be/o83ySjHxHJg) | [Pt.5](https://youtu.be/JLzaTnHYNig)
 * **S1-S2 幕间曲** [学习问卷反馈及一些思考](https://www.bilibili.com/video/av77348095/)
-  * YouTube: [Full]()
+  * YouTube: [Full](https://youtu.be/o54Idkcw7PM)
 * **S2 第6章** [字符串数据](https://www.bilibili.com/video/av79265783/)
-  * YouTube: [Pt.1]() | [Pt.2]() | [Pt.3]() | [Pt.4]()
+  * YouTube: [Pt.1](https://youtu.be/roJ_w8CA6Sc) | [Pt.2](https://youtu.be/wJEflEFrHpM) | [Pt.3](https://youtu.be/Q3L5RbF5gyw) | [Pt.4](https://youtu.be/beFv6Ml0kMs)
 
 ## 支线课程
 * **新手必看** [第一讲 - 目录，文件和命令行](https://www.bilibili.com/video/av73373248)
