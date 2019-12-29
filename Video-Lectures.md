@@ -30,6 +30,8 @@
   * YouTube: [Pt.1](https://youtu.be/ByX4Rmk8Ttk) | [Pt.2](https://youtu.be/fL1rNw1-ItU)
 * [第四讲 - Markdown](https://www.bilibili.com/video/av75225128/)
   * YouTube: [Pt.1](https://youtu.be/cAzENvAoZnE) | [Pt.2](https://youtu.be/wOINCAy4ygc)
+* [第五讲 - Visual Studio Code](https://www.bilibili.com/video/av81151637/)
+  * YouTube: [Full](https://youtu.be/QD9usuqWK9A)
 
 ## 你点我讲 On-Demand
 * [移动应用开发之 iOS 篇（SwiftUI）](https://www.bilibili.com/video/av78502970)
