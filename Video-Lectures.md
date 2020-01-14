@@ -5,11 +5,11 @@
 ## 环境准备
 
 * [Windows 下的编程环境准备](https://www.bilibili.com/video/av62640239/)
-  * YouTube: [Full](https://youtu.be/dfoUKV5gHf8)
+  * [国外镜像](https://youtu.be/dfoUKV5gHf8)
 * [macOS 下的编程环境准备](https://www.bilibili.com/video/av62687425/)
-  * YouTube: [Full](https://youtu.be/UgF1CCN2CHs)
+  * [国外镜像](https://youtu.be/UgF1CCN2CHs)
 * [学习工具和学习用书准备](https://www.bilibili.com/video/av71399509/)
-  * YouTube: [Full](https://youtu.be/0ZBzkMdBlGI)
+  * [国外镜像](https://youtu.be/0ZBzkMdBlGI)
 
 ## 主线课程
 * **S1 第10章** [数的进制、字符及字符编码、字符串基本操作](https://www.bilibili.com/video/av75561581/)
