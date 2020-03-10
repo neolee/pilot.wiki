@@ -89,7 +89,7 @@ xcode-select --install
 brew update && brew doctor
 ```
 
-### 安装 JupyterLab 时发生网络错误（或者用 `pip install` 安装任何包出现网络错误）怎么办？
+### 安装 JupyterLab （或用 `pip install` 安装其他包）发生网络错误怎么办？
 答：`pip` 从 PyPi 源下载和更新 Python 的第三方软件包，而国内有一些比较可靠地 PyPi 镜像源，比如清华的这个：
 
 > https://mirror.tuna.tsinghua.edu.cn/help/pypi/
