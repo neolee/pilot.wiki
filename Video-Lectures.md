@@ -40,6 +40,7 @@
 * [第五讲 - Visual Studio Code](https://www.bilibili.com/video/av81151637/) ✻
   * [国外镜像](https://youtu.be/QD9usuqWK9A)
 * [第六讲 - Scientific Python](https://www.bilibili.com/video/BV1b7411t7yN/) ✪
+
 注：标记 ✻ 的是推荐新手必学的课程，最好尽快学习；标记 ✪ 的是要求一定基础的进阶内容，建议 S2 课程进展到后期再学习。
 
 ## 你点我讲 On-Demand
